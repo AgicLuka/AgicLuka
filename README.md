@@ -34,7 +34,7 @@ Some of the questions I had in mind while building it:
 <a href="https://github.com/AgicLuka/transformer-lab"><img src="assets/transformer-lab-blueprint.png" width="100%" alt="Transformer Lab, showing a 476-parameter transformer as a 3D technical drawing"></a>
 
 An interactive 3D lab that runs real transformers in the browser, from a hand-built model with 476 parameters to GPT-2 small.
-**[See the code](https://github.com/AgicLuka/transformer-lab)**
+The site is live at **[transformer-lab.pages.dev](https://transformer-lab.pages.dev)**. **[See the code](https://github.com/AgicLuka/transformer-lab)**
 
 - **Inference engine written from scratch** in TypeScript and tested against PyTorch reference outputs.
 - **Interpretability tools:** hide a word, switch off an attention head, patch activations or read the model's guess after each layer.
