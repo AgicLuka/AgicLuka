@@ -11,10 +11,16 @@ I'm a developer, and these are some of the personal projects I build in my own t
 A Croatian and English guide to fish and fishing. I use AI for all of it: design, illustrations, writing, code and testing.
 The code is private; the site is live at **[ribarica.eu](https://ribarica.eu/en/)**.
 
-- **AI assistant** that answers questions from the site's own content
-- **[MCP server](https://ribarica.eu/en/ai-asistenti)** that lets Claude and ChatGPT look up forecasts, fish and catch rules
-- **Fish profiles, articles and river forecasts** in both languages, built to be easy to find in search and by AI assistants
-- **Its own look**, with painted scenes, fish illustrations, and light and dark themes
+Some of the questions I had in mind while building it:
+
+- **What if the AI makes something up?** The assistant answers only from the site's own content and links to the pages it used.
+- **What if the AI is down?** A second model is ready to step in. If that fails too, you still get the best matching pages.
+- **What if people ask ChatGPT or Claude instead of visiting?** They can look things up on Ribarica directly, through its [MCP server](https://ribarica.eu/en/ai-asistenti).
+- **What if a fishing rule is missing?** The site never treats that as permission to keep a fish.
+- **What if the forecast data stops updating?** A monitor checks it every few minutes and emails me.
+- **Who is it for?** Children and older people too, so it has plain language, large buttons, two languages, and light and dark themes.
+- **What does it need to know about you?** Very little. There are no accounts, cookies or ad tracking.
+- **What if I break something?** Automated tests run before every release.
 
 `Cloudflare Workers` `Workers AI` `Durable Objects` `MCP` `JavaScript` `Python`
 
