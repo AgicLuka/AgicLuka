@@ -1,12 +1,16 @@
-# Hi, I'm Luka
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Hi, I'm Luka. An animated drawing of a small transformer that reads the words Hi, I'm and predicts Luka.">
+</picture>
 
 I'm a developer, and these are some of the personal projects I build in my own time, mostly to see how far I can push AI. Most of the others are private. Ribarica is a fishing guide that Claude and ChatGPT can look things up in. Transformer Lab runs GPT-2 in your browser and shows what happens inside.
 
----
+<p>
+  <a href="https://ribarica.eu/en/"><img src="assets/ribarica.png" width="49%" alt="Ribarica home page"></a>
+  <a href="https://github.com/AgicLuka/transformer-lab"><img src="assets/transformer-lab.png" width="49%" alt="Transformer Lab, showing a 476-parameter transformer as a 3D technical drawing"></a>
+</p>
 
 ## Ribarica: a whole product built with AI
-
-[![Ribarica home page](assets/ribarica.png)](https://ribarica.eu/en/)
 
 A Croatian and English guide to fish and fishing. I use AI for all of it: design, illustrations, writing, code and testing.
 The code is private; the site is live at **[ribarica.eu](https://ribarica.eu/en/)**.
@@ -27,8 +31,6 @@ Some of the questions I had in mind while building it:
 `Cloudflare Workers` `Workers AI` `Durable Objects` `MCP` `JavaScript` `Python`
 
 ## Transformer Lab: a language model you can take apart
-
-[![Transformer Lab, showing a 476-parameter transformer as a 3D technical drawing](assets/transformer-lab.png)](https://github.com/AgicLuka/transformer-lab)
 
 An interactive 3D lab that runs real transformers in the browser, from a hand-built model with 476 parameters to GPT-2 small.
 **[See the code](https://github.com/AgicLuka/transformer-lab)**
