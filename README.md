@@ -11,6 +11,8 @@ I'm a developer, and these are some of the personal projects I build in my own t
 A Croatian and English guide to fish and fishing. I use AI for all of it: design, illustrations, writing, code and testing.
 The code is private; the site is live at **[ribarica.eu](https://ribarica.eu/en/)**.
 
+It was also a test of how far I could take technical SEO. Pages are pre-built as plain HTML, the Croatian and English versions point to each other, and structured data tells search engines whether they're reading about a fish, an article or a common question. There's also an `llms.txt` file that guides AI assistants.
+
 Some of the questions I had in mind while building it:
 
 - **What if the AI makes something up?** The assistant answers only from the site's own content and links to the pages it used.
