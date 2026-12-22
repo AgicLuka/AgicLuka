@@ -11,16 +11,10 @@ I'm a developer, and these are some of the personal projects I build in my own t
 A Croatian and English guide to fish and fishing. I use AI for all of it: design, illustrations, writing, code and testing.
 The code is private; the site is live at **[ribarica.eu](https://ribarica.eu/en/)**.
 
-| Area | What to look at |
-| --- | --- |
-| **AI features** | An [assistant](https://ribarica.eu/en/) that answers from the site's own content, and a public [MCP server](https://ribarica.eu/en/ai-asistenti) that lets Claude and ChatGPT look up forecasts, fish and catch rules |
-| **Content** | 145 fish profiles and 55 articles, each in two languages |
-| **SEO** | 566 pages in the sitemap, with language links, structured data and an `llms.txt` file for AI assistants |
-| **Performance** | Lighthouse: 98 on desktop, 88 on mobile |
-| **Accessibility and SEO checks** | Lighthouse: 100 for both |
-| **Design** | A custom visual style with painted scenes, fish illustrations, and light and dark themes |
-
-<sub>Lighthouse scores are for the English home page, measured in December 2026.</sub>
+- **AI assistant** that answers questions from the site's own content
+- **[MCP server](https://ribarica.eu/en/ai-asistenti)** that lets Claude and ChatGPT look up forecasts, fish and catch rules
+- **Fish profiles, articles and river forecasts** in both languages, built to be easy to find in search and by AI assistants
+- **Its own look**, with painted scenes, fish illustrations, and light and dark themes
 
 `Cloudflare Workers` `Workers AI` `Durable Objects` `MCP` `JavaScript` `Python`
 
