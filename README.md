@@ -1,7 +1,7 @@
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Hi, I'm Luka. An animated drawing of a small transformer that reads the words Hi, I'm and predicts Luka.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hello-dark.svg">
+  <img src="assets/hello-light.svg" width="100%" alt="Hi, I'm Luka. An animated drawing of a small transformer that reads the words Hi, I'm and predicts Luka.">
 </picture>
 </p>
 
