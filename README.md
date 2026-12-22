@@ -1,6 +1,6 @@
 # Hi, I'm Luka
 
-I'm a developer, and these are the personal projects I build in my own time, mostly to see how far I can push AI. Ribarica is a fishing guide that Claude and ChatGPT can look things up in. Transformer Lab runs GPT-2 in your browser and shows what happens inside.
+I'm a developer, and these are some of the personal projects I build in my own time, mostly to see how far I can push AI. Most of the others are private. Ribarica is a fishing guide that Claude and ChatGPT can look things up in. Transformer Lab runs GPT-2 in your browser and shows what happens inside.
 
 ---
 
