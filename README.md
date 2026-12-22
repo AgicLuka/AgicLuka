@@ -1,8 +1,6 @@
 # Hi, I'm Luka
 
-I build software powered by AI, with whatever stack fits the job. I made Ribarica, a fishing guide that Claude and ChatGPT can look things up in, and Transformer Lab, which runs GPT-2 in your browser and shows what happens inside.
-
-📍 Osijek, Croatia, working remotely · [LinkedIn](https://www.linkedin.com/in/luka-agic-508703252/) · [Email](mailto:agic.luke@gmail.com)
+I'm a developer, and these are the personal projects I build in my own time, mostly to see how far I can push AI. Ribarica is a fishing guide that Claude and ChatGPT can look things up in. Transformer Lab runs GPT-2 in your browser and shows what happens inside.
 
 ---
 
@@ -10,8 +8,8 @@ I build software powered by AI, with whatever stack fits the job. I made Ribaric
 
 [![Ribarica home page](assets/ribarica.png)](https://ribarica.eu/en/)
 
-A Croatian and English guide to fish and fishing, and my working example of what one developer can do with AI today. I used it across the design, illustrations, writing, code and testing.
-The code is private; the product is live at **[ribarica.eu](https://ribarica.eu/en/)**.
+A Croatian and English guide to fish and fishing. I use AI for all of it: design, illustrations, writing, code and testing.
+The code is private; the site is live at **[ribarica.eu](https://ribarica.eu/en/)**.
 
 | Area | What to look at |
 | --- | --- |
@@ -41,8 +39,6 @@ An interactive 3D lab that runs real transformers in the browser, from a hand-bu
 
 ---
 
-## How I work
+## How I build
 
-I build with AI coding agents. Written architecture docs, automated tests and CI keep the results in check.
-
-**I've built with:** TypeScript, JavaScript, Python, React, Astro, three.js, Cloudflare, C#/.NET, PHP and SQL
+I work with AI coding agents. Written architecture docs, automated tests and CI keep the results in check.
