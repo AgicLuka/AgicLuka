@@ -6,16 +6,23 @@ I build software powered by AI, with whatever stack fits the job. I made Ribaric
 
 ---
 
-## Ribarica: a live product that AI assistants can use
+## Ribarica: a whole product built with AI
 
 [![Ribarica home page](assets/ribarica.png)](https://ribarica.eu/en/)
 
-A Croatian and English fishing guide with species profiles, fishing rules, exam practice and river forecasts.
+A Croatian and English guide to fish and fishing, and my working example of what one developer can do with AI today. I used it across the design, illustrations, writing, code and testing.
 The code is private; the product is live at **[ribarica.eu](https://ribarica.eu/en/)**.
 
-- **Public MCP server.** Assistants such as Claude and ChatGPT can call five read-only tools for forecasts, best fishing times, fish profiles, catch rules and locations. Connect it at `https://ribarica.eu/mcp` ([setup guide](https://ribarica.eu/en/ai-asistenti)).
-- **Grounded AI assistant.** Retrieval runs in the browser. The server checks the retrieved passages against its own copy of the knowledge base, then streams an answer based on them.
-- **Built for real costs and failures.** There are daily AI limits per visitor and for the whole site. When the AI is unavailable, users still get search results.
+| Area | What to look at |
+| --- | --- |
+| **AI features** | An [assistant](https://ribarica.eu/en/) that answers from the site's own content, and a public [MCP server](https://ribarica.eu/en/ai-asistenti) that lets Claude and ChatGPT look up forecasts, fish and catch rules |
+| **Content** | 145 fish profiles and 55 articles, each in two languages |
+| **SEO** | 566 pages in the sitemap, with language links, structured data and an `llms.txt` file for AI assistants |
+| **Performance** | Lighthouse: 98 on desktop, 88 on mobile |
+| **Accessibility and SEO checks** | Lighthouse: 100 for both |
+| **Design** | A custom visual style with painted scenes, fish illustrations, and light and dark themes |
+
+<sub>Lighthouse scores are for the English home page, measured in December 2026.</sub>
 
 `Cloudflare Workers` `Workers AI` `Durable Objects` `MCP` `JavaScript` `Python`
 
