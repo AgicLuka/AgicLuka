@@ -3,11 +3,13 @@
   <img src="assets/header-light.svg" width="100%" alt="Hi, I'm Luka. An animated drawing of a small transformer that reads the words Hi, I'm and predicts Luka.">
 </picture>
 
+<br>
+
 I'm a developer, and these are some of the personal projects I build in my own time, mostly to see how far I can push AI. Most of the others are private. Ribarica is a fishing guide that Claude and ChatGPT can look things up in. Transformer Lab runs GPT-2 in your browser and shows what happens inside.
 
 <p>
   <a href="https://ribarica.eu/en/"><img src="assets/ribarica.png" width="49%" alt="Ribarica home page"></a>
-  <a href="https://github.com/AgicLuka/transformer-lab"><img src="assets/transformer-lab.png" width="49%" alt="Transformer Lab, showing a 476-parameter transformer as a 3D technical drawing"></a>
+  <a href="https://github.com/AgicLuka/transformer-lab"><img src="assets/transformer-lab-blueprint.png" width="49%" alt="Transformer Lab, showing a 476-parameter transformer as a 3D technical drawing"></a>
 </p>
 
 ## Ribarica: a whole product built with AI
