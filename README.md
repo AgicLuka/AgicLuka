@@ -31,7 +31,7 @@ Some of the questions I had in mind while building it:
 
 ## Transformer Lab: a language model you can take apart
 
-<a href="https://github.com/AgicLuka/transformer-lab"><img src="assets/transformer-lab-blueprint.png" width="100%" alt="Transformer Lab, showing a 476-parameter transformer as a 3D technical drawing"></a>
+<a href="https://github.com/AgicLuka/transformer-lab"><img src="assets/transformer-lab-words.webp" width="100%" alt="Transformer Lab: GPT-2 small as a row of glass blocks, with threads of light from its word table to a map where words used alike stand close together"></a>
 
 An interactive 3D lab that runs real transformers in the browser, from a hand-built model with 476 parameters to GPT-2 small.
 The site is live at **[transformer-lab.pages.dev](https://transformer-lab.pages.dev)**. **[See the code](https://github.com/AgicLuka/transformer-lab)**
